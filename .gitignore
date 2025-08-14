@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Model files (can be regenerated)
+*.h5
+*.pkl
+
+# Environment variables
+.env
+
+# IDE specific
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS specific
+.DS_Store
+Thumbs.db
